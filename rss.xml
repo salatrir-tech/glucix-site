@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Glucix</title>
+<link>https://glucix.com/</link>
+<description>Evidence-based explainers on nutrition, blood sugar and everyday metabolic health.</description>
+<language>en</language>
+<item>
+<title>A short walk after eating: what the evidence actually shows</title>
+<link>https://glucix.com/walking-after-meals.html</link>
+<guid>https://glucix.com/walking-after-meals.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+<description>A 2022 meta-analysis of seven randomised crossover trials found light walking breaks lowered post-meal glucose and insulin.</description>
+</item>
+<item>
+<title>Does cooling rice really lower the glucose hit? Yes, a little</title>
+<link>https://glucix.com/cooled-rice-resistant-starch.html</link>
+<guid>https://glucix.com/cooled-rice-resistant-starch.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+<description>Chilling cooked rice raises resistant starch and lowers the glucose response in a 15-person crossover trial.</description>
+</item>
+<item>
+<title>Why the glycemic index cannot tell you what your blood sugar will do</title>
+<link>https://glucix.com/glycemic-index-limits.html</link>
+<guid>https://glucix.com/glycemic-index-limits.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+<description>The glycemic index is a laboratory average, and people vary by 68 percent in glucose response to identical meals.</description>
+</item>
+</channel></rss>
